@@ -12,26 +12,21 @@ int main(){
 
   int age = 2026 - birth_year;
 
-
   bool isNull = age < 1;
   bool isOne = age == 1;
-  bool isMore = age > 1;
 
   if (isNull)
   {
     printf("Age is Null\n");
   }
-  if (isOne)
+  else if (isOne)
   {
     printf("Age: %d year\n", age);
   }
-  if (isMore)
+  else
   {
     printf("Age: %d years\n", age);
   }
   
-  
-  
-
   return 0;
 }
