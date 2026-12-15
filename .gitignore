@@ -6,3 +6,6 @@
 
 #Executable Files
 main
+
+#macos files
+.DS_store
