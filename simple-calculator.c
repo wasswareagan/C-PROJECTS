@@ -3,38 +3,49 @@
 
 int main(){
 
-  int num1 = 0;
-  float num2 = 0; 
+  int num1;
+  int num2; 
+  float result;
 
   char operator;
 
-  scanf("%d, %c, %f", &num1, &operator, &num2);
+  printf("Enter first number: ");
+  scanf("%d", &num1);
+
+  printf("Enter second number: ");
+  scanf("%d", &num2);
+
+  printf("Enter Operator(+, -, /, *): ");
+  scanf(" %c", &operator); //we leave some space before the %c to remove the white space especially after integers
 
   if (operator == '+')
   {
-    printf("Answer = %f\n", num1 + num2);
+    result = num1 + num2;
+    printf("\n%d %c %d\n", num1, operator, num2);
+    printf("RESULT = %.1f\n", result);
   }
   
   else if (operator == '-')
   {
-    printf("Answer = %f\n", num1 - num2);
+    result = num1 - num2;
+    printf("\n%d %c %d\n", num1, operator, num2);
+    printf("RESULT = %.1f\n", result);
   }
 
   else if (operator == '*')
   {
-    printf("Answer = %f\n", num1 * num2);
-  }
-
-  else if (operator == '*')
-  {
-    printf("Answer = %f\n", num1 * num2);
+    result = num1 * num2;
+    printf("\n%d %c %d\n", num1, operator, num2);
+    printf("RESULT = %.1f\n", result);
   }
 
   else if (operator == '/')
     {
+      result = (float)num1 / num2;
+      printf("\n%d %c %d\n", num1, operator, num2);
         if (num2 != 0)
         {
-            printf("Result: %.2f\n", num1 / num2);
+            printf("RESULT: %.1f\n", result);
         }
         else
         {
